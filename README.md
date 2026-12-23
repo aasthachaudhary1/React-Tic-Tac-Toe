@@ -4,7 +4,7 @@ A modern and interactive Tic Tac Toe game built using React, JavaScript and CSS.
 
 ## Game Preview
 
-![React Tic Tac Toe Game](tic-tac-toescreenshot.png)
+![React Tic Tac Toe Game](https://github.com/aasthachaudhary1/React-Tic-Tac-Toe/raw/main/tic-tac-toescreenshot.png)
 
 ## Features
 
@@ -32,7 +32,7 @@ A modern and interactive Tic Tac Toe game built using React, JavaScript and CSS.
    git clone https://github.com/aasthachaudhary1/React-Tic-Tac-Toe.git
    ```
 
-2. Navigate to the project folder:
+2. Open the project folder:
 
    ```bash
    cd React-Tic-Tac-Toe
@@ -71,8 +71,8 @@ src/
 └── main.jsx
 ```
 
+## Author
 
-Author
 **Aastha Chaudhary**
 
 [GitHub Profile](https://github.com/aasthachaudhary1)
