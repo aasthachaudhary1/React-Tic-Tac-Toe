@@ -1,16 +1,78 @@
-# React + Vite
+# React Tic Tac Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive Tic Tac Toe game built using React, JavaScript and CSS. Play against a friend or challenge the computer with different difficulty levels.
 
-Currently, two official plugins are available:
+## Game Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React Tic Tac Toe Game](tic-tac-toescreenshot.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Player vs Player mode
+- Player vs CPU mode
+- Three difficulty levels: Easy, Medium and Hard
+- Scoreboard to track Player X wins, Player O wins and ties
+- Automatic winner and draw detection
+- Reset and start a new round
+- Responsive user interface
+- Computer opponent with different playing strategies
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- CSS
+- Vite
+
+## How to Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/aasthachaudhary1/React-Tic-Tac-Toe.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd React-Tic-Tac-Toe
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── GameBoard.jsx
+│   ├── Header.jsx
+│   ├── ModeSelector.jsx
+│   ├── ResultModal.jsx
+│   └── ScoreBoard.jsx
+├── utils/
+│   └── gameLogic.js
+├── App.css
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+
+
+**Aastha Chaudhary**
+
+[GitHub Profile](https://github.com/aasthachaudhary1)
